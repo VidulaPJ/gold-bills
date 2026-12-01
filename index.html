@@ -61,6 +61,10 @@
   .tag { float: right; background: var(--gold); color: #fff; border-radius: 5px; padding: 0 6px; font-size: 11px; font-weight: 700; }
 
   section { padding: 44px 0; }
+  .feedback-card { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px;
+    background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px; }
+  .feedback-card h2 { margin: 0 0 6px; }
+  .feedback-card p { margin: 0; color: var(--muted); max-width: 560px; }
   section.alt { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
   h2 { font-size: 27px; margin: 0 0 8px; letter-spacing: -.3px; }
   .sub { color: var(--muted); margin: 0 0 24px; }
@@ -153,7 +157,7 @@ footer { border-top:1px solid #E1E6EC; }
 <header class="top">
   <div class="wrap">
     <div class="brand"><i></i> Gold Bills</div>
-    <nav><a href="#features">Features</a><a href="#private">Privacy</a><a href="#install">Install</a><a href="guides/">Guides</a><a href="#faq">FAQ</a><a href="#support">Support</a></nav>
+    <nav><a href="#features">Features</a><a href="#private">Privacy</a><a href="#install">Install</a><a href="guides/">Guides</a><a href="#feedback">Feedback</a><a href="#faq">FAQ</a><a href="#support">Support</a></nav>
   </div>
 </header>
 
@@ -255,6 +259,18 @@ footer { border-top:1px solid #E1E6EC; }
     <p style="margin-top:18px;font-size:14.5px;color:var(--muted)">Check your download (optional): compare its SHA-256 with
       <a href="https://github.com/VidulaPJ/gold-bills/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a>.
       All versions and release notes: <a href="https://github.com/VidulaPJ/gold-bills/releases">releases</a>.</p>
+  </div>
+</section>
+
+<section id="feedback">
+  <div class="wrap">
+    <div class="feedback-card">
+      <div>
+        <h2>Tried Gold Bills?</h2>
+        <p>Tell us what worked, what read wrong, or what you'd like it to check next. It takes a minute, and no sign-up is needed.</p>
+      </div>
+      <a class="btn primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdfrArAbjLF_8vNaARjd4GK7ClrPxgscJa_ieZQBDJeID9pHg/viewform?usp=pp_url&amp;entry.2052075214=Website" data-goatcounter-click="feedback-website">Give feedback <small>Opens a short Google Form</small></a>
+    </div>
   </div>
 </section>
 
