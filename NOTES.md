@@ -1,4 +1,10 @@
-## Gold Bills 2.5.0
+## Gold Bills 2.5.1
+
+**A new look.** Gold Bills now uses the shared brand colours for Vidula's apps: plum and gold, on an ivory background, with a new app icon (a gold bar on plum with a gold dot). The same colours are on this website.
+
+Nothing else has changed: the same checks, your bills stay, and still no internet permission. Android and Windows. Install over the old version.
+
+### 2.5.0
 
 New checks for the ways jewellery bills really overcharge — not just arithmetic:
 
