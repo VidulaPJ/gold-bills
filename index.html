@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#234E70">
+<meta name="theme-color" content="#3B1F4A">
 <title>Gold Bills — free gold bill checker: making charges, GST &amp; rate</title>
 <meta name="description" content="Free offline app for Android and Windows that shows what you really paid for on a gold jewellery bill: stones charged as gold, hidden wastage, making charges, GST and rates above the printed rate. Track the gold you own and work out zakat. Nothing leaves your device.">
 <link rel="canonical" href="https://vidulapj.github.io/gold-bills/">
@@ -15,7 +15,7 @@
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Gold Bills", "operatingSystem": "Android 8+, Windows 10/11", "applicationCategory": "FinanceApplication", "description": "Checks gold jewellery bills (totals, printed rate, making charges, GST), tracks the gold you own and works out zakat. Works offline.", "url": "https://vidulapj.github.io/gold-bills/", "downloadUrl": "https://github.com/VidulaPJ/gold-bills/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "author": {"@type": "Person", "name": "Vidula"}}</script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23234E70'/%3E%3Cpath d='M16 40l8-16h16l8 16z' fill='%23D49B27'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233B1F4A'/%3E%3Cpath d='M14 42l8-16h16l8 16z' fill='%23E7A93A'/%3E%3Ccircle cx='50' cy='15' r='5' fill='%23E7A93A'/%3E%3C/svg%3E">
 <style>
   :root {
     --gold: #b8860b; --gold-dark: #7a5a08; --gold-light: #fff4d6; --cream: #fffaf0;
@@ -101,70 +101,70 @@
   /* ---- Support (UPI) ---- */
   .support { display: grid; grid-template-columns: 1fr auto; gap: 36px; align-items: center; }
   .upi-id { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 16px; font-size: 15px; }
-  .upi-id span { color: #5B6470; }
-  .upi-id code { font-size: 17px; padding: 6px 10px; background: #fff; border: 1px solid #E1E6EC; color: #234E70; }
+  .upi-id span { color: #6B6170; }
+  .upi-id code { font-size: 17px; padding: 6px 10px; background: #fff; border: 1px solid #E7E1E8; color: #3B1F4A; }
   .upi-id button { font: inherit; font-weight: 600; padding: 6px 14px; border-radius: 8px; cursor: pointer;
-                   background: #fff; color: #234E70; border: 2px solid #D49B27; }
+                   background: #fff; color: #3B1F4A; border: 2px solid #E7A93A; }
   .upi-pay { display: none; }
-  .fine { font-size: 13.5px; color: #5B6470; margin: 12px 0 0; }
-  .qr { margin: 0; text-align: center; background: #fff; border: 1px solid #E1E6EC; border-top: 3px solid #D49B27;
+  .fine { font-size: 13.5px; color: #6B6170; margin: 12px 0 0; }
+  .qr { margin: 0; text-align: center; background: #fff; border: 1px solid #E7E1E8; border-top: 3px solid #E7A93A;
         border-radius: 14px; padding: 14px 14px 10px; }
   .qr img { display: block; image-rendering: pixelated; }
-  .qr figcaption { font-size: 13px; color: #5B6470; margin-top: 6px; }
+  .qr figcaption { font-size: 13px; color: #6B6170; margin-top: 6px; }
   @media (max-width: 820px) {
     .support { grid-template-columns: 1fr; }
     .qr { justify-self: center; }
     .upi-pay { display: inline-flex; }          /* on a phone: open the UPI app directly */
   }
 
-  /* ---- Slate-blue theme (same colours as the apps) ---- */
-/* Palette: Slate Blue #234E70, Warm Ochre Gold #D49B27, Light Cool Gray #F4F6F8, White #FFFFFF, Charcoal #222831 */
-:root { --gold:#D49B27; --gold-dark:#234E70; --gold-light:#FBF3E2; --cream:#F4F6F8; --ink:#222831; --muted:#5B6470;
-        --line:#E1E6EC; --good:#1E7B4A; }
-body { background:#F4F6F8; color:#222831; }
-a { color:#234E70; }
-header.top { background:#234E70; color:#fff; border-bottom:3px solid #D49B27; }
-header.top nav a { color:#D7E2EC; } header.top nav a:hover { color:#fff; }
-.brand i { background:#D49B27; } .brand i::after { background:#fff; }
-.hero { background:#F4F6F8; }
-h1 { color:#234E70; }
+  /* ---- Brand: Vidula's apps, "Plum & gold" (Gold Bills' accent is gold) ---- */
+/* Palette: Plum #3B1F4A, Gold #E7A93A, Ivory #FAF7F3, White #FFFFFF, Charcoal #221C26 */
+:root { --gold:#E7A93A; --gold-dark:#3B1F4A; --gold-light:#FBF3E2; --cream:#FAF7F3; --ink:#221C26; --muted:#6B6170;
+        --line:#E7E1E8; --good:#1E7B4A; }
+body { background:#FAF7F3; color:#221C26; }
+a { color:#3B1F4A; }
+header.top { background:#3B1F4A; color:#fff; border-bottom:3px solid #E7A93A; }
+header.top nav a { color:#D9CCE0; } header.top nav a:hover { color:#fff; }
+.brand i { background:#E7A93A; } .brand i::after { background:#fff; }
+.hero { background:#FAF7F3; }
+h1 { color:#3B1F4A; }
 h1 { text-wrap: balance; }
-h1 em { color:#234E70; text-decoration: underline; text-decoration-color:#D49B27; text-decoration-thickness:.11em;
+h1 em { color:#3B1F4A; text-decoration: underline; text-decoration-color:#E7A93A; text-decoration-thickness:.11em;
         text-underline-offset:.14em; text-decoration-skip-ink: none; }
-.lead { color:#5B6470; }
-.btn.primary { background:#234E70; border-color:#234E70; color:#fff; }
-.btn.secondary { background:#fff; color:#234E70; border-color:#D49B27; }
-.trust span::before { color:#D49B27; }
-section.alt { background:#FFFFFF; border-color:#E1E6EC; }
-.feature, section.alt .feature { background:#fff; border:1px solid #E1E6EC; border-top:3px solid #D49B27;
-                                 box-shadow: 0 1px 3px rgba(34,40,49,.06); }
-section.alt .feature { background:#F4F6F8; }
-h2 { color:#234E70; } .feature h3 { color:#222831; }
-.phone { background:#fff; box-shadow: 0 24px 50px rgba(35,78,112,.22), 0 0 0 9px #234E70; }
-.phone .bar { background:#234E70; color:#fff; }
-.card { border-color:#E1E6EC; } .card.total { background:#FBF3E2; border-color:#D49B27; }
-.tag { background:#D49B27; color:#222831; }
-.private li b { color:#234E70; }
-.note { background:#fff; border:1px solid #E1E6EC; border-left:4px solid #D49B27; }
-code { background:#EEF2F6; color:#234E70; }
-details { background:#fff; border-color:#E1E6EC; } details summary { color:#234E70; }
-footer { border-top:1px solid #E1E6EC; }
+.lead { color:#6B6170; }
+.btn.primary { background:#3B1F4A; border-color:#3B1F4A; color:#fff; }
+.btn.secondary { background:#fff; color:#3B1F4A; border-color:#E7A93A; }
+.trust span::before { color:#E7A93A; }
+section.alt { background:#FFFFFF; border-color:#E7E1E8; }
+.feature, section.alt .feature { background:#fff; border:1px solid #E7E1E8; border-top:3px solid #E7A93A;
+                                 box-shadow: 0 1px 3px rgba(34,28,38,.06); }
+section.alt .feature { background:#FAF7F3; }
+h2 { color:#3B1F4A; } .feature h3 { color:#221C26; }
+.phone { background:#fff; box-shadow: 0 24px 50px rgba(59,31,74,.22), 0 0 0 9px #3B1F4A; }
+.phone .bar { background:#3B1F4A; color:#fff; }
+.card { border-color:#E7E1E8; } .card.total { background:#FBF3E2; border-color:#E7A93A; }
+.tag { background:#E7A93A; color:#221C26; }
+.private li b { color:#3B1F4A; }
+.note { background:#fff; border:1px solid #E7E1E8; border-left:4px solid #E7A93A; }
+code { background:#F1EAF2; color:#3B1F4A; }
+details { background:#fff; border-color:#E7E1E8; } details summary { color:#3B1F4A; }
+footer { border-top:1px solid #E7E1E8; }
 
   /* ---- Dec 2026: flagged card, nav button, screenshots ---- */
   .card.flag { background:#FDECEC; border-color:#F0B8B8; }
   .card .warn { color:#B3261E; font-weight:600; margin-top:4px; }
   header.top nav { display:flex; align-items:center; }
-  header.top nav a.nav-dl { background:#D49B27; color:#222831; font-weight:700; padding:7px 14px; border-radius:9px; }
-  header.top nav a.nav-dl:hover { color:#222831; filter:brightness(1.06); }
-  .notes { margin:12px 0 0; font-size:13.5px; color:#5B6470; }
+  header.top nav a.nav-dl { background:#E7A93A; color:#221C26; font-weight:700; padding:7px 14px; border-radius:9px; }
+  header.top nav a.nav-dl:hover { color:#221C26; filter:brightness(1.06); }
+  .notes { margin:12px 0 0; font-size:13.5px; color:#6B6170; }
   .notes a { white-space:nowrap; }
   .vt { display:inline-block; font-weight:700; color:#1E7B4A; background:#E7F4EC; border:1px solid #BFE0CB; border-radius:6px; padding:0 6px; }
   .shots { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:28px; }
   .shots figure { margin:0; }
-  .shots img { width:100%; height:auto; display:block; border-radius:18px; border:1px solid #E1E6EC;
-               box-shadow:0 10px 26px rgba(35,78,112,.14); background:#fff; }
-  .shots figcaption { margin-top:10px; font-size:14.5px; color:#5B6470; }
-  .shots figcaption b { color:#222831; display:block; }
+  .shots img { width:100%; height:auto; display:block; border-radius:18px; border:1px solid #E7E1E8;
+               box-shadow:0 10px 26px rgba(59,31,74,.14); background:#fff; }
+  .shots figcaption { margin-top:10px; font-size:14.5px; color:#6B6170; }
+  .shots figcaption b { color:#221C26; display:block; }
   @media (max-width: 820px) { header.top nav a { display:none; } header.top nav a.nav-dl { display:inline-block; margin-left:0; } }
   @media (max-width: 820px) { .shots { grid-template-columns:1fr; max-width:360px; margin-left:auto; margin-right:auto; } }
 </style>
